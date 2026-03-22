@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Home</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+body {
+    background-image: url('images/home.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.6);
+    min-height: 100vh;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    width: 250px;
+    background: #222;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+button {
+    background: #00ffcc;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #00ccaa;
+}
+
+nav {
+    background: #222;
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #00ffcc;
+}
+
+/* 🔥 Discord Button */
+.discord-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 65px;
+    height: 65px;
+    cursor: pointer;
+    z-index: 999;
+    transition: transform 0.3s;
+    border-radius: 50%;
+}
+
+.discord-btn:hover {
+    transform: scale(1.2);
+}
+</style>
+
+</head>
+<body>
+
+<div class="overlay">
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="mods.html">Mods</a>
+    <a href="resource.html">Resource Packs</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<p class="glow-blue big-text">Welcome To PvP Hub</p>
+<p class="glow-blue big-text">You can Downloads Mods and Resource Packs For PvP</p>
+
+<div class="container">
+
+<div class="card">
+<h2 style="color: #fa0000;">Mods</h2>
+<p class="glow">Check out the best Minecraft mods PvP for 1.21.11</p>
+<a href="mods.html"><button>View Mods</button></a>
+</div>
+
+<div class="card">
+<h2 style="color: #f700ff;">Resource</h2>
+<p class="glow-pink">Best resource pack for PvP</p>
+<a href="resource.html"><button>View Packs</button></a>
+</div>
+
+</div>
+</div>
+
+<!-- 🔗 Discord Button -->
+<a href="https://discord.gg/Kqzz2AEtaN" target="_blank">
+    <img src="images/discord.png" class="discord-btn">
+</a>
+
+</body>
+</html>
